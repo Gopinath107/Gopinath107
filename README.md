@@ -1,54 +1,52 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hi%20there,%20I'm%20Gopinath!%20%F0%9F%91%8B&fontSize=50" />
-</div>
+  
+# <img src="https://media.giphy.com/media/hvRJCLFzcasr14yMyj/giphy.gif" width="30px"> Gopinath 
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&height=60&lines=Software+Engineer;Architecting+Digital+Experiences;AI+and+Full-Stack+Developer" alt="Typing SVG" />
 
-<div align="center">
-  <p><b>Software Engineer | Open Source Enthusiast | Tinkerer</b></p>
-  <p>Welcome to my GitHub profile! I build cool things with code, ranging from web applications to AI-powered desktop tools.</p>
-</div>
-
-<br/>
-
-## 🚀 About Me
-
-- 🔭 I’m currently working on **[AI Meeting Co-Pilot](https://github.com/Gopinath107/ai-meeting-copilot)**, a stealthy, real-time AI assistant for Windows meetings (Teams, Zoom, Meet) powered by local WASAPI loopback, Azure OpenAI, and Whisper STT.
-- 🌱 I’m currently learning deeper architectures in **Generative AI** and **Electron Desktop Apps**.
-- 💬 Ask me about **JavaScript/TypeScript, Python, and modern web architectures**.
-- 📫 How to reach me: You can usually find me coding away!
-
-<br/>
-
-## 💻 Tech Stack & Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<p align="center">
+  <a href="https://github.com/Gopinath107">
+    <img src="https://img.shields.io/badge/GitHub-Profile-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
-<br/>
+---
 
-## 📊 GitHub Stats
+*Crafting high-performance applications and exploring the cutting edge of Generative AI and modern software architecture.*
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gopinath107&show_icons=true&theme=dracula&hide_border=true&count_private=true" alt="Gopinath's GitHub stats" height="195"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gopinath107&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" height="195"/>
 </div>
 
 <br/>
 
-## 🔥 Recent Highlights
+### ⚡ Technologies & Tools
 
-- Shipped **[AI Meeting Co-Pilot](https://github.com/Gopinath107/ai-meeting-copilot)**, bridging the gap between desktop STT and seamless, real-time AI contextual answering without relying on cloud bot-joins.
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,electron,tailwind,git,github,vscode,windows&perline=12&theme=dark" />
+  </a>
+</div>
+
+<br/>
+
+### 📊 Engineering Metrics
+
+<div align="center">
+  <a href="https://github.com/Gopinath107">
+    <img src="https://github-readme-stats.vercel.app/api?username=Gopinath107&show_icons=true&theme=react&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6" height="195" alt="stats"/>
+  </a>
+  <a href="https://github.com/Gopinath107">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gopinath107&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=3B82F6" height="195" alt="languages"/>
+  </a>
+</div>
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=100&section=footer" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gopinath107&theme=react&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=3B82F6&height=4&width=100%" />
 </div>
