@@ -14,13 +14,19 @@ I turn ideas and complex workflows into useful software, combining thoughtful in
 
 ## 🧠 AI focus
 
-I'm currently going deeper into applied AI, connecting language models, voice and real-time interfaces to practical product workflows.
+I connect language models, voice and real-time interfaces to practical product workflows.
 
 **LLM-powered experiences** — integrating AI assistants and features into applications.
 
 **Voice & real-time AI** — building voice-enabled AI features and responsive experiences.
 
 **AI in products** — AI Wealth's advisor and voice features, and AI integration in OneStop's HR portal.
+
+**AI engineering concepts**
+
+- **Agent systems:** context and harness engineering, durable execution and human-in-the-loop workflows.
+- **Interoperability & interfaces:** Model Context Protocol (MCP), Agent2Agent (A2A), Agent Skills, generative UI and MCP Apps.
+- **Reliability & security:** agent evaluations, observability and least-privilege tool access.
 
 ## ⚡ What I build
 
