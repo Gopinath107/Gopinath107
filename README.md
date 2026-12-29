@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi, I'm Gopinath Kannan 👋</h1>
 
-<p align="center">Full-stack developer · AI applications · Real-time systems</p>
+<p align="center">AI & full-stack developer · LLM-powered applications · Real-time experiences</p>
 
 <div align="center">
   
@@ -11,6 +11,16 @@
 </div>
 
 I turn ideas and complex workflows into useful software, combining thoughtful interfaces, dependable APIs and practical AI. My work spans enterprise platforms, life sciences and Veeva Vault integrations, and real-time experiences.
+
+## 🧠 AI focus
+
+I'm currently going deeper into applied AI, connecting language models, voice and real-time interfaces to practical product workflows.
+
+**LLM-powered experiences** — integrating AI assistants and features into applications.
+
+**Voice & real-time AI** — building voice-enabled AI features and responsive experiences.
+
+**AI in products** — AI Wealth's advisor and voice features, and AI integration in OneStop's HR portal.
 
 ## ⚡ What I build
 
