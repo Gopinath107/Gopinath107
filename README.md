@@ -49,6 +49,8 @@ I turn ideas and complex workflows into useful software, combining thoughtful in
 
 I also work on full-stack enterprise platforms, building workflow-rich interfaces and the services behind them.
 
+**OneStop** — an HR portal with AI integration.
+
 ---
 
 📍 Chennai · [Connect on LinkedIn](https://www.linkedin.com/in/gopinathk947/)
