@@ -1,20 +1,32 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=210&section=header&text=Gopinath%20Kannan&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20%7C%20AI%20%7C%20Real-time%20systems&descAlignY=56&descSize=16" alt="Gopinath Kannan - Full-stack, AI and real-time systems" /></p>
+![Blue and teal wave](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f766e&height=100&section=header)
 
-# Hi, I'm Gopinath 👋
+<h1 align="center">Hi, I'm Gopinath Kannan 👋</h1>
 
-**Building useful products from interface to intelligence.**
+<p align="center">Full-stack developer · AI applications · Real-time systems</p>
 
-I work across Java, Python and modern web technologies, bringing together AI, automation, thoughtful interfaces and dependable APIs. My work spans AI applications and agents, life sciences and Veeva Vault integrations, and real-time product experiences.
+<div align="center">
+  
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gopinathk947/) [![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gopinath107?tab=repositories)
 
-## 🚀 What I build
+</div>
 
-| 🧠 AI & automation | 🖥️ Product interfaces | ⚡ Backend & real-time |
-| :--- | :--- | :--- |
-| LLM-powered features, voice experiences and practical workflows | Interactive dashboards, maps and responsive web applications | REST APIs, secure workflows, data processing and live updates |
+I turn ideas and complex workflows into useful software, combining thoughtful interfaces, dependable APIs and practical AI. My work spans enterprise platforms, life sciences and Veeva Vault integrations, and real-time experiences.
+
+## ⚡ What I build
+
+**AI & automation** — LLM-powered features, voice experiences and practical workflows.
+
+**Interfaces & platforms** — responsive dashboards, maps and enterprise workflow portals.
+
+**Backend & integrations** — REST APIs, secure workflows, document processing and live updates.
 
 ## 🛠️ Technology & tools
 
-<p align="center"><img src="https://skillicons.dev/icons?i=java,python,js,ts,react,nextjs,vite,tailwind,nodejs,electron,spring,postgres,supabase,docker,aws,vercel,git,github,githubactions,maven&perline=10" alt="Java, Python, JavaScript, TypeScript, React, Next.js, Vite, Tailwind, Node.js, Electron, Spring, PostgreSQL, Supabase, Docker, AWS, Vercel, Git, GitHub, GitHub Actions and Maven" /></p>
+<div align="center">
+  
+  ![Technology icons](https://skillicons.dev/icons?i=java,python,js,ts,react,nextjs,vite,tailwind,nodejs,electron,spring,postgres,supabase,docker,aws,vercel,git,github,githubactions,maven&theme=light&perline=10)
+
+</div>
 
 **Languages:** Java · Python · JavaScript · TypeScript
 
@@ -22,17 +34,21 @@ I work across Java, Python and modern web technologies, bringing together AI, au
 
 **Backend & AI:** Spring Boot · Spring Security · JPA/Hibernate · Node.js · REST · WebSocket · Groq · OpenRouter
 
-**Data & delivery:** PostgreSQL · Supabase · AWS S3 · Docker · Vercel · Git · GitHub Actions · Maven · Vitest
+**Data & delivery:** PostgreSQL · Supabase · AWS S3 · Docker · Vercel · GitHub Actions · Maven · Vitest
 
-## ✨ Selected projects
+## 🚀 Selected work
 
-| Project | What it's about |
-| :--- | :--- |
-| [**AI Wealth**](https://github.com/Gopinath107/ai-wealth) · [Backend](https://github.com/Gopinath107/ai-wealth-backend) | An AI-powered wealth dashboard with portfolio tracking, an advisor and voice features. |
-| [**Resource Management**](https://github.com/Gopinath107/RMS-UI) · [Backend](https://github.com/Gopinath107/rms-app) | An enterprise workflow UI and API with role-based access, resource tracking and document processing. |
-| [**Doctor Finding App**](https://github.com/Gopinath107/Doctor-Finding-App) | A doctor discovery application with an interactive, map-based interface. |
-| [**Callyzer Backend**](https://github.com/Gopinath107/callyzer-backend) | A Spring Boot backend for real-time call-log monitoring and analytics. |
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [AI Wealth](https://github.com/Gopinath107/ai-wealth) | Portfolio dashboard with an AI advisor and voice features | React, TypeScript, Supabase |
+| [RMS](https://github.com/Gopinath107/rms-app) · [UI](https://github.com/Gopinath107/RMS-UI) | Document-focused workflows with a web interface and API | Spring Boot, PostgreSQL, React |
+| [Doctor Finding App](https://github.com/Gopinath107/Doctor-Finding-App) | Find doctors through an interactive, map-based experience | React, TypeScript, Leaflet |
+| [Callyzer Backend](https://github.com/Gopinath107/callyzer-backend) | Real-time call-log monitoring backend | Java, Spring Boot |
 
-## 🤝 Connect
+### Beyond the public repositories
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gopinathk947/) [![GitHub](https://img.shields.io/badge/GitHub-Explore%20repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gopinath107?tab=repositories)
+I also work on full-stack enterprise platforms, building workflow-rich interfaces and the services behind them.
+
+---
+
+📍 Chennai · [Connect on LinkedIn](https://www.linkedin.com/in/gopinathk947/)
